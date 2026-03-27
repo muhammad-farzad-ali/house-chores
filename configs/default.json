@@ -1,0 +1,11 @@
+{
+  "members": ["Farzad", "Arsam", "Anand", "Harron"],
+  "categories": {
+    "Living Room": ["Trash + Kitchen + Floor Cleaning"]
+  },
+  "startDate": "2026-03-22",
+  "rules": {
+    "rotation": "weekly",
+    "max_tasks_per_person": 1
+  }
+}

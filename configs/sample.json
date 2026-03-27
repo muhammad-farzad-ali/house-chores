@@ -1,0 +1,13 @@
+{
+  "members": ["Ali", "John", "Sara"],
+  "categories": {
+    "Cleaning": ["Vacuum", "Dusting", "Bathroom"],
+    "Kitchen": ["Dishes", "Trash", "Countertops"],
+    "Misc": ["Laundry", "Groceries"]
+  },
+  "startDate": "2025-01-01",
+  "rules": {
+    "rotation": "weekly",
+    "max_tasks_per_person": 2
+  }
+}
